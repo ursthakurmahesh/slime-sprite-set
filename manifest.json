@@ -1,0 +1,36 @@
+{
+  "character": "slime",
+  "frame_size": [
+    128,
+    128
+  ],
+  "pivot": "bottom-center",
+  "pivot_px": [
+    64,
+    112
+  ],
+  "animations": {
+    "idle": {
+      "strip": "idle_strip.png",
+      "frames": 8,
+      "fps": 9,
+      "loop": true,
+      "frame_order": "left to right",
+      "notes": "breathing squash and stretch, no vertical travel"
+    },
+    "hop": {
+      "strip": "hop_strip.png",
+      "frames": 8,
+      "fps": 11,
+      "loop": true,
+      "frame_order": "left to right",
+      "notes": "crouch, launch, apex, fall, land, recover; vertical travel is baked into the frames, so play it in place"
+    }
+  },
+  "palette": {
+    "body": "#22222c",
+    "body_deep": "#0a0a0f",
+    "rim": "#3a3c4a",
+    "eyes": "#f5f5f8"
+  }
+}
